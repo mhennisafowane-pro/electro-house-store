@@ -1,0 +1,11 @@
+Electro House source project
+- Store: /
+- Admin: /admin
+- Username: adminelectrohouse
+- D1 binding: DB -> electro-house-db (ID supplied by owner)
+- Set Worker secrets in Cloudflare: ADMIN_PASSWORD and AUTH_SECRET (long random secret).
+- Do not share passwords in chat.
+- Products are stored in D1. Product image is currently entered as a public image URL; direct image uploads require an R2 bucket.
+- WhatsApp order text uses encodeURIComponent and real line breaks.
+- The existing deployed site is not changed by preparing this package.
+- Deploy this source as a Worker with assets and D1 binding; uploading public/ alone will not work.

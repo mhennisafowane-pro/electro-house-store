@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "electro-house-store",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "electro-house-db",
+      "database_id": "2eae063d-e2c1-42e5-bb10-f38627e1"
+    }
+  ]
+}
